@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fdf5f2"/>
+      <stop offset="100%" style="stop-color:#f5e4de"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#g2)"/>
+  <ellipse cx="200" cy="290" rx="95" ry="140" fill="#f5e0d8" opacity="0.45"/>
+  <!-- Fingers -->
+  <rect x="118" y="165" width="26" height="85" rx="13" fill="#f7e8e0"/>
+  <rect x="154" y="132" width="28" height="110" rx="14" fill="#f7e8e0"/>
+  <rect x="192" y="122" width="28" height="112" rx="14" fill="#f7e8e0"/>
+  <rect x="230" y="140" width="28" height="100" rx="14" fill="#f7e8e0"/>
+  <rect x="264" y="176" width="24" height="74" rx="12" fill="#f7e8e0"/>
+  <!-- Nails  rose pâle -->
+  <rect x="118" y="154" width="26" height="24" rx="8" fill="#ffd6d0" opacity="0.8"/>
+  <rect x="154" y="120" width="28" height="26" rx="8" fill="#ffd6d0" opacity="0.8"/>
+  <rect x="192" y="110" width="28" height="26" rx="8" fill="#ffd6d0" opacity="0.8"/>
+  <rect x="230" y="128" width="28" height="26" rx="8" fill="#ffd6d0" opacity="0.8"/>
+  <rect x="264" y="166" width="24" height="22" rx="7" fill="#ffd6d0" opacity="0.8"/>
+  <!-- Palm -->
+  <rect x="108" y="244" width="192" height="132" rx="22" fill="#f7e8e0"/>
+  <text x="200" y="428" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9897a" opacity="0.7">Rose pâle naturel</text>
+</svg>

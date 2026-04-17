@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0e8e4"/>
+      <stop offset="100%" style="stop-color:#e8d4cc"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#g3)"/>
+  <ellipse cx="200" cy="280" rx="92" ry="138" fill="#e8d0c4" opacity="0.4"/>
+  <!-- Fingers  slightly longer/square -->
+  <rect x="116" y="158" width="30" height="95" rx="8" fill="#f5e4dc"/>
+  <rect x="156" y="126" width="30" height="120" rx="8" fill="#f5e4dc"/>
+  <rect x="196" y="116" width="30" height="125" rx="8" fill="#f5e4dc"/>
+  <rect x="236" y="134" width="30" height="108" rx="8" fill="#f5e4dc"/>
+  <rect x="272" y="170" width="25" height="80" rx="8" fill="#f5e4dc"/>
+  <!-- Nails nude carré -->
+  <rect x="116" y="146" width="30" height="26" rx="4" fill="#e8c2b0"/>
+  <rect x="156" y="114" width="30" height="28" rx="4" fill="#e8c2b0"/>
+  <rect x="196" y="104" width="30" height="28" rx="4" fill="#e8c2b0"/>
+  <rect x="236" y="122" width="30" height="28" rx="4" fill="#e8c2b0"/>
+  <rect x="272" y="159" width="25" height="24" rx="4" fill="#e8c2b0"/>
+  <!-- Palm -->
+  <rect x="106" y="244" width="196" height="136" rx="22" fill="#f5e4dc"/>
+  <text x="200" y="432" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9897a" opacity="0.7">Nude carré</text>
+</svg>
