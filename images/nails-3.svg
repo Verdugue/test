@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8e0d8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ccc0b4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="nail3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fdf5ee;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8d0c0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="nail3tip" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0eae4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skin3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0c4a0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c8a880;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="500" height="600" fill="url(#bg3)"/>
+  <ellipse cx="250" cy="430" rx="155" ry="72" fill="url(#skin3)" opacity="0.9"/>
+  <rect x="158" y="210" width="50" height="195" rx="25" fill="url(#skin3)"/>
+  <rect x="216" y="172" width="50" height="225" rx="25" fill="url(#skin3)"/>
+  <rect x="274" y="188" width="50" height="210" rx="25" fill="url(#skin3)"/>
+  <rect x="332" y="222" width="48" height="182" rx="24" fill="url(#skin3)"/>
+  <!-- French manicure - natural base -->
+  <rect x="158" y="210" width="50" height="65" rx="25" fill="url(#nail3)"/>
+  <rect x="216" y="172" width="50" height="68" rx="25" fill="url(#nail3)"/>
+  <rect x="274" y="188" width="50" height="66" rx="25" fill="url(#nail3)"/>
+  <rect x="332" y="222" width="48" height="62" rx="24" fill="url(#nail3)"/>
+  <!-- White tips for french -->
+  <rect x="158" y="210" width="50" height="20" rx="25" fill="url(#nail3tip)"/>
+  <rect x="216" y="172" width="50" height="22" rx="25" fill="url(#nail3tip)"/>
+  <rect x="274" y="188" width="50" height="21" rx="25" fill="url(#nail3tip)"/>
+  <rect x="332" y="222" width="48" height="19" rx="24" fill="url(#nail3tip)"/>
+  <ellipse cx="183" cy="222" rx="9" ry="14" fill="white" opacity="0.3"/>
+  <ellipse cx="241" cy="184" rx="9" ry="14" fill="white" opacity="0.3"/>
+  <ellipse cx="299" cy="200" rx="9" ry="14" fill="white" opacity="0.3"/>
+  <ellipse cx="356" cy="234" rx="8" ry="12" fill="white" opacity="0.3"/>
+  <text x="250" y="530" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#5a4a3a" opacity="0.7">French Naturel</text>
+  <text x="250" y="556" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#7a5a4a" opacity="0.6">Tematik Nails</text>
+</svg>

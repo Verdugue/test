@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2a3a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a28;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="nail4" x1="0%" y1="0%" x2="30%" y2="100%">
+      <stop offset="0%" style="stop-color:#a02030;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6b1020;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skin4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d8a888;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b88868;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="560" height="480" fill="url(#bg4)"/>
+  <!-- Jeans texture suggestion -->
+  <rect x="0" y="300" width="560" height="180" fill="#4a6080" opacity="0.6" rx="0"/>
+  <rect x="0" y="295" width="560" height="12" fill="#5a7090" opacity="0.4"/>
+  <!-- Hand -->
+  <ellipse cx="280" cy="320" rx="170" ry="65" fill="url(#skin4)" opacity="0.95"/>
+  <rect x="170" y="150" width="52" height="165" rx="26" fill="url(#skin4)"/>
+  <rect x="230" y="120" width="52" height="190" rx="26" fill="url(#skin4)"/>
+  <rect x="290" y="135" width="52" height="180" rx="26" fill="url(#skin4)"/>
+  <rect x="350" y="162" width="50" height="155" rx="25" fill="url(#skin4)"/>
+  <!-- Deep red/wine nails -->
+  <rect x="170" y="150" width="52" height="62" rx="26" fill="url(#nail4)"/>
+  <rect x="230" y="120" width="52" height="66" rx="26" fill="url(#nail4)"/>
+  <rect x="290" y="135" width="52" height="64" rx="26" fill="url(#nail4)"/>
+  <rect x="350" y="162" width="50" height="60" rx="25" fill="url(#nail4)"/>
+  <!-- Glossy shine on wine nails -->
+  <ellipse cx="190" cy="162" rx="8" ry="18" fill="white" opacity="0.2"/>
+  <ellipse cx="250" cy="132" rx="8" ry="18" fill="white" opacity="0.2"/>
+  <ellipse cx="310" cy="147" rx="8" ry="18" fill="white" opacity="0.2"/>
+  <ellipse cx="369" cy="174" rx="7" ry="16" fill="white" opacity="0.2"/>
+  <!-- Small highlight line -->
+  <line x1="185" y1="155" x2="185" y2="178" stroke="white" stroke-width="2" opacity="0.15"/>
+  <line x1="245" y1="125" x2="245" y2="148" stroke="white" stroke-width="2" opacity="0.15"/>
+  <line x1="305" y1="140" x2="305" y2="163" stroke="white" stroke-width="2" opacity="0.15"/>
+  <line x1="364" y1="167" x2="364" y2="188" stroke="white" stroke-width="2" opacity="0.15"/>
+  <text x="280" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#f0d0d8" opacity="0.8">Rouge Bordeaux</text>
+  <text x="280" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#d0b0b8" opacity="0.6">Tematik Nails</text>
+</svg>

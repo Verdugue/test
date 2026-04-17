@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tematik Nails – Salon de Manucure à Aix-en-Provence</title>
+  <meta name="description" content="Tematik Nails, salon de manucure à Aix-en-Provence. Pose de vernis semi-permanent, nail art, ongles naturels. Prenez rendez-vous dès maintenant." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__title">Tematik Nails</span>
+        <span class="logo__sub">Salon de Manucure · Aix-en-Provence</span>
+      </a>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#avis">Avis</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:0769971326" class="btn btn--nav">Appeler</a>
+      </nav>
+      <button class="burger" aria-label="Menu" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services" onclick="toggleMenu()">Services</a>
+      <a href="#galerie" onclick="toggleMenu()">Galerie</a>
+      <a href="#avis" onclick="toggleMenu()">Avis</a>
+      <a href="#contact" onclick="toggleMenu()">Contact</a>
+      <a href="tel:0769971326" class="btn btn--outline">07 69 97 13 26</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content container">
+      <p class="hero__tag">Bienvenue chez</p>
+      <h1 class="hero__title">Tematik Nails</h1>
+      <p class="hero__subtitle">L'art de la manucure, avec soin &amp; précision à Aix-en-Provence</p>
+      <div class="hero__rating">
+        <div class="stars" aria-label="Note de 4.8 sur 5">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" class="star--half"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <span class="hero__score">4,8 / 5</span>
+        <span class="hero__reviews">· 19 avis Google</span>
+      </div>
+      <a href="tel:0769971326" class="btn btn--primary">Prendre rendez-vous</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="services">
+    <div class="container about__grid">
+      <div class="about__text">
+        <span class="section-tag">Notre philosophie</span>
+        <h2 class="section-title">Un soin méticuleuxpour des ongles parfaits</h2>
+        <p>Chez <strong>Tematik Nails</strong>, chaque prestation est réalisée avec passion et précision par <strong>Soria</strong>, artiste ongulaire installée au cœur d'Aix-en-Provence. Que vous souhaitiez des ongles naturels sublimés ou une pose sophistiquée, vous êtes entre de bonnes mains.</p>
+        <p>Le salon vous accueille dans un cadre <strong>cosy, propre et chaleureux</strong>, propice à la détente. L'hygiène est une priorité absolue : chaque outil est soigneusement désinfecté entre chaque client.</p>
+        <ul class="about__list">
+          <li>
+            <span class="icon">✦</span>
+            <div><strong>Soin du détail</strong><br/>Chaque prestation est réalisée avec minutie et patience.</div>
+          </li>
+          <li>
+            <span class="icon">✦</span>
+            <div><strong>Hygiène irréprochable</strong><br/>Matériel stérilisé, cabine impeccable.</div>
+          </li>
+          <li>
+            <span class="icon">✦</span>
+            <div><strong>Prix justes</strong><br/>Une qualité premium à un tarif honnête.</div>
+          </li>
+        </ul>
+      </div>
+      <div class="about__image-wrap">
+        <img src="images/nails-1.svg" alt="Manucure réalisée chez Tematik Nails" class="about__img" />
+        <div class="about__badge">
+          <span class="about__badge-score">4,8</span>
+          <span class="about__badge-label">Note Google</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section section--alt">
+    <div class="container">
+      <span class="section-tag center">Prestations</span>
+      <h2 class="section-title center">Ce que nous proposons</h2>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">💅</div>
+          <h3>Vernis semi-permanent</h3>
+          <p>Pose et retrait de vernis gel longue durée, parfaite tenue jusqu'à 3-4 semaines.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">✨</div>
+          <h3>Pose d'ongles</h3>
+          <p>Extensions et poses capsules pour des ongles de rêve, naturels ou sculptés.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🌿</div>
+          <h3>Soin des mains</h3>
+          <p>Exfoliation, hydratation et modelage pour des mains douces et soignées.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🎨</div>
+          <h3>Nail Art</h3>
+          <p>Décoration et motifs personnalisés pour exprimer votre style unique.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section class="gallery section" id="galerie">
+    <div class="container">
+      <span class="section-tag center">Portfolio</span>
+      <h2 class="section-title center">Nos réalisations</h2>
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--large">
+          <img src="images/nails-1.svg" alt="Ongles nude avec bague – Tematik Nails" loading="lazy" />
+          <div class="gallery__overlay">
+            <span>Nude élégant</span>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <img src="images/nails-2.svg" alt="Ongles roses naturels – Tematik Nails" loading="lazy" />
+          <div class="gallery__overlay">
+            <span>Rose nacré</span>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <img src="images/nails-3.svg" alt="Ongles french naturels – Tematik Nails" loading="lazy" />
+          <div class="gallery__overlay">
+            <span>French naturel</span>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--wide">
+          <img src="images/nails-4.svg" alt="Ongles bordeaux – Tematik Nails" loading="lazy" />
+          <div class="gallery__overlay">
+            <span>Rouge bordeaux</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section class="reviews section section--alt" id="avis">
+    <div class="container">
+      <span class="section-tag center">Témoignages</span>
+      <h2 class="section-title center">Ce que disent nos clientes</h2>
+
+      <div class="reviews__summary">
+        <div class="reviews__score-big">4,8</div>
+        <div class="reviews__stars-wrap">
+          <div class="stars stars--lg">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" class="star--half"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p>Basé sur <strong>19 avis Google</strong></p>
+        </div>
+      </div>
+
+      <div class="reviews__grid">
+
+        <article class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">E</div>
+            <div>
+              <strong class="review-card__name">Emilie</strong>
+              <p class="review-card__meta">10 avis · il y a 5 mois · Novembre 2025</p>
+            </div>
+          </div>
+          <div class="stars stars--sm">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote class="review-card__text">
+            "Très soignée et minutieuse ! Pose de vernis semi permanent parfaitement réalisée. Prix très correct vu la qualité de la prestation réalisée. Salon très propre, très agréable. Je recommande +++"
+          </blockquote>
+          <span class="review-card__badge">Vernis semi-permanent</span>
+        </article>
+
+        <article class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar review-card__avatar--b">R</div>
+            <div>
+              <strong class="review-card__name">Rim Jouini</strong>
+              <p class="review-card__meta">6 avis · il y a 8 mois · Juillet 2025</p>
+            </div>
+          </div>
+          <div class="stars stars--sm">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote class="review-card__text">
+            "Je suis passée chez Tematik Nails pour faire les ongles de mes mains. Elle a le sens du détail, prend son temps, et son travail est soigné et de qualité. Je recommande les yeux fermés ! Merci beaucoup Soria"
+          </blockquote>
+          <span class="review-card__badge">Pose d'ongles</span>
+        </article>
+
+        <article class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar review-card__avatar--c">M</div>
+            <div>
+              <strong class="review-card__name">Magali Boyer</strong>
+              <p class="review-card__meta">1 avis · il y a 10 mois · Mai 2025</p>
+            </div>
+          </div>
+          <div class="stars stars--sm">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote class="review-card__text">
+            "Je suis cliente chez Tematik Nails depuis que Soria s'est installée place des cardeurs il y a plusieurs semaines. Le salon est agréable, cosy et (très important) tout est très propre."
+          </blockquote>
+          <span class="review-card__badge">Cliente fidèle</span>
+        </article>
+
+      </div>
+
+      <div class="reviews__cta">
+        <a href="https://maps.google.com/?cid=Tematik+Nails+Aix-en-Provence" target="_blank" rel="noopener" class="btn btn--outline">
+          Voir tous les avis Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <span class="section-tag">Nous trouver</span>
+        <h2 class="section-title">Informations &amp; Contact</h2>
+
+        <ul class="contact__list">
+          <li>
+            <span class="contact__icon">📍</span>
+            <div>
+              <strong>Adresse</strong>
+              <p>3 Rue du Cancel<br/>13100 Aix-en-Provence</p>
+            </div>
+          </li>
+          <li>
+            <span class="contact__icon">📞</span>
+            <div>
+              <strong>Téléphone</strong>
+              <p><a href="tel:0769971326">07 69 97 13 26</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="contact__icon">🕐</span>
+            <div>
+              <strong>Horaires</strong>
+              <ul class="hours">
+                <li><span>Lundi – Vendredi</span><span>09:00 – 19:00</span></li>
+                <li><span>Samedi</span><span>09:00 – 18:00</span></li>
+                <li><span>Dimanche</span><span>Fermé</span></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="contact__icon">📍</span>
+            <div>
+              <strong>Code Plus</strong>
+              <p>GCJW+2C Aix-en-Provence</p>
+            </div>
+          </li>
+        </ul>
+
+        <a href="tel:0769971326" class="btn btn--primary">Appeler pour réserver</a>
+      </div>
+      <div class="contact__map">
+        <iframe
+          title="Localisation Tematik Nails"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2883.1234!2d5.44753!3d43.52975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12c98d7a66b81a4b%3A0x1!2s3+Rue+du+Cancel%2C+13100+Aix-en-Provence!5e0!3m2!1sfr!2sfr!4v1714000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__brand">Tematik Nails</p>
+        <p class="footer__address">3 Rue du Cancel · 13100 Aix-en-Provence</p>
+      </div>
+      <div class="footer__links">
+        <a href="tel:0769971326">07 69 97 13 26</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#avis">Avis</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Tematik Nails · Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+
+    // Smooth reveal on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.service-card, .review-card, .gallery__item, .about__text, .about__image-wrap').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>

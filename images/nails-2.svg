@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 550" width="500" height="550">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0e4de;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dcc8be;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="nail2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffe8e8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0c0c0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skin2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0d0b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dcb898;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="500" height="550" fill="url(#bg2)"/>
+  <ellipse cx="250" cy="400" rx="150" ry="70" fill="url(#skin2)" opacity="0.9"/>
+  <rect x="162" y="200" width="48" height="180" rx="24" fill="url(#skin2)"/>
+  <rect x="218" y="165" width="48" height="210" rx="24" fill="url(#skin2)"/>
+  <rect x="274" y="182" width="48" height="198" rx="24" fill="url(#skin2)"/>
+  <rect x="330" y="215" width="46" height="175" rx="23" fill="url(#skin2)"/>
+  <!-- Rose pink nails -->
+  <rect x="162" y="200" width="48" height="58" rx="24" fill="url(#nail2)"/>
+  <rect x="218" y="165" width="48" height="62" rx="24" fill="url(#nail2)"/>
+  <rect x="274" y="182" width="48" height="60" rx="24" fill="url(#nail2)"/>
+  <rect x="330" y="215" width="46" height="56" rx="23" fill="url(#nail2)"/>
+  <ellipse cx="186" cy="212" rx="9" ry="13" fill="white" opacity="0.35"/>
+  <ellipse cx="242" cy="177" rx="9" ry="13" fill="white" opacity="0.35"/>
+  <ellipse cx="298" cy="194" rx="9" ry="13" fill="white" opacity="0.35"/>
+  <ellipse cx="353" cy="227" rx="8" ry="12" fill="white" opacity="0.35"/>
+  <text x="250" y="495" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#6b4c3b" opacity="0.7">Rose Nacré</text>
+  <text x="250" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#8b6355" opacity="0.6">Tematik Nails</text>
+</svg>
